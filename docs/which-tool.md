@@ -7,7 +7,7 @@
 | Reduce 2D detector images | **Nika** (Igor Pro) | pyNika will be documented here later |
 | Reduce USAXS data | **Indra** (Igor Pro) | |
 | Make figures for a paper or talk | **Bernardyn** | Reads NXcanSAS data and saved pyIrena results |
-| Model anisotropic particle populations from several 1D cuts | **Anisa** | Beta; see its [GitHub page](https://github.com/jilavsky/anisa) |
+| Model anisotropic particle populations from several 1D cuts | **Anisa** | Beta; see its [manual](https://jilavsky-docs.readthedocs.io/projects/anisa/) |
 | Ask an AI model to run these tools on my data | **AIDA** | Uses the pyIrena and Bernardyn MCP servers |
 
 All the Python packages read and write the same NXcanSAS HDF5 files (see {doc}`data-formats`), so

@@ -23,6 +23,7 @@ https://jilavsky-docs.readthedocs.io/en/stable/                      ← this re
 https://jilavsky-docs.readthedocs.io/projects/pyirena/en/stable/     ← jilavsky/pyirena  docs/
 https://jilavsky-docs.readthedocs.io/projects/bernardyn/en/stable/   ← jilavsky/bernardyn docs/
 https://jilavsky-docs.readthedocs.io/projects/aida/en/stable/        ← jilavsky/aida     docs/
+https://jilavsky-docs.readthedocs.io/projects/anisa/en/latest/       ← jilavsky/anisa    docs/
 https://saxs-igorcodedocs.readthedocs.io/en/stable/                  ← unchanged, stand-alone
 ```
 
@@ -232,7 +233,8 @@ Changed from the draft:
 | 5. Drafts and shot lists | done (2026-11-17) | Tool pages per `tools/_template.md`; `SHOTLIST.md`; automated screenshots (`QWidget.grab()`) where possible |
 | 6. Walk-through | open: Christmas break, Jan | Screenshots and corrections (NEXT.md) |
 | 7. Release | done (2026-11-23) | pyIrena 1.3.1, Bernardyn 1.2.0, AIDA 1.1.2 switch their Help buttons to RTD |
-| Later | 2027 | Anisa, pyNika; Igor modernization (separate branch in SAXS_IgorCodeDocs) |
+| 8. Anisa | 2027-01 | Docs in the template (Anisa repo); RTD subproject `jilavsky-anisa`, alias `anisa`; default `latest` until its first non-beta release |
+| Later | 2027 | pyNika; Igor modernization (separate branch in SAXS_IgorCodeDocs) |
 
 ## 8. Igor manuals (unchanged from the draft, deferred)
 

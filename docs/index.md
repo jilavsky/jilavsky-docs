@@ -31,6 +31,13 @@ AI Data Assistant: a desktop workbench for using local or cloud language models 
 pyIrena, Bernardyn and other scientific tools, in your own data folders.
 :::
 
+:::{grid-item-card} Anisa
+:link: https://jilavsky-docs.readthedocs.io/projects/anisa/
+
+Models SAS from anisotropic samples: populations of oriented spheroids fitted to several 1D
+cuts at once, in absolute units. The successor of Igor AnisoSAS. Beta.
+:::
+
 :::{grid-item-card} Irena, Nika, Indra (Igor Pro)
 :link: https://saxs-igorcodedocs.readthedocs.io/en/stable/
 
@@ -40,9 +47,8 @@ reduction).
 
 ::::
 
-Coming later: **Anisa** (anisotropic particle populations) and **pyNika** (2D data reduction in
-Python). Until their manuals are here, see their GitHub pages:
-[Anisa](https://github.com/jilavsky/anisa), [pyNika](https://github.com/jilavsky/pynika).
+Coming later: **pyNika** (2D data reduction in Python). Until its manual is here, see its
+[GitHub page](https://github.com/jilavsky/pynika).
 
 ```{toctree}
 :maxdepth: 1
