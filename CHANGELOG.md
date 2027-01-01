@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- 2027-01-01: Docs pins `myst-parser` 5.2.1 and `pydata-sphinx-theme` 0.26.0 (Dependabot) in the
+  home site, the template and all four packages (pyIrena, Bernardyn, AIDA, Anisa), so the
+  copies stay identical.
 - 2027-01-01: Anisa joins the family: navbar entry (home page and template), home-page card,
   which-tool, installation and data-format rows; accent colour added to the template table.
   Installation page: all packages now need Python >= 3.11.
