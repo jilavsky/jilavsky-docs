@@ -32,6 +32,7 @@ with h5py.File("file.h5", "r") as f:
 |---|---|---|
 | pyIrena | `entry/<tool>_results` groups next to the data, plus the panel setup as JSON | pyIrena manual, *HDF5 layout* reference page |
 | Bernardyn | Its own graph packages, `*.bernardyn.h5` (data, styles, previews) | Bernardyn manual, *Data flow and formats* |
+| Anisa | `*.anisa.h5` results: every direction's data with its model curve, fitted parameters, the model setup | Anisa manual, *Files* reference page |
 | AIDA | Does not write SAS data; it calls the tools above | |
 
 Each package documents its own groups in full. This page lists only what you need to move data

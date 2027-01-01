@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- 2027-01-01: Anisa joins the family: navbar entry (home page and template), home-page card,
+  which-tool, installation and data-format rows; accent colour added to the template table.
+  Installation page: all packages now need Python >= 3.11.
+  RTD subproject `jilavsky-anisa` (alias `anisa`, default `latest`) is live; the Anisa navbar
+  line is in pyIrena, Bernardyn, AIDA and Anisa too.
 - 2026-11-23: Health check after the first releases. pyIrena 1.3.1, Bernardyn 1.2.0 and AIDA 1.1.2
   are on PyPI with their Help buttons on Read the Docs. `stable` exists for all three; all 19 Help
   targets (including anchors) resolve on it; a crawl of the four sites (109 pages) found no broken

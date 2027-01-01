@@ -35,9 +35,8 @@ Health check of 2026-11-23: 109 pages crawled, no broken internal link.
 
 ## Later
 
-- Phase 6: Anisa and pyNika (PLAN.md §7). Neither has a `docs/conf.py` yet (Anisa has only
-  `docs/parameters.md`; pyNika has four loose pages). Add each to `intersphinx_mapping` and the
-  navbar only after its RTD site is live.
+- pyNika (PLAN.md §7): no `docs/conf.py` yet (four loose pages). Add it to `intersphinx_mapping`
+  and the navbar only after its RTD site is live.
 - Igor manuals modernization (PLAN.md §8), separate branch in `SAXS_IgorCodeDocs`.
 
 ## Restarting
